@@ -1,14 +1,13 @@
-# Programming Languages for Data Analysis (CS504) — HW4
+# Iris Dataset Analysis in Julia
 
-Coursework for **Programming Languages for Data Analysis (CS504)**, Department of Computer Science,
-Bishop's University.
+Exploratory data analysis and linear regression on the classic Iris dataset, implemented end-to-end in **Julia**.
 
 ## Data analysis with Julia — the Iris dataset
 
 Exploring and modelling the Iris dataset in **Julia**, using DataFrames, Plots, CSV, StatsBase and
 GLM.
 
-The solution is in [`HW4_Julia.ipynb`](HW4_Julia.ipynb) (Jupyter, Julia kernel).
+The notebook is in [`iris_analysis.ipynb`](iris_analysis.ipynb) (Jupyter, Julia kernel).
 
 ## What the notebook does
 
@@ -34,12 +33,12 @@ using Pkg
 Pkg.add(["DataFrames", "Plots", "CSV", "PlutoUI", "StatsBase", "GLM", "IJulia"])
 ```
 
-Open `HW4_Julia.ipynb` with a Jupyter Julia kernel (IJulia).
+Open `iris_analysis.ipynb` with a Jupyter Julia kernel (IJulia).
 
 ## Files
 
 | File | Description |
 |------|-------------|
-| `HW4_Julia.ipynb` | Full solution |
-| `HW4.pdf` | Assignment description |
+| `iris_analysis.ipynb` | Full implementation and analysis |
+| `PROJECT_BRIEF.pdf` | Project brief (goals, objectives, outcomes) |
 | `iris2.csv` | Iris dataset |
